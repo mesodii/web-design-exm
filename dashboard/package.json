@@ -1,0 +1,23 @@
+{
+  "name": "interactive-ui-dashboard",
+  "version": "1.0.0",
+  "description": "Интерактивная панель управления UI-компонентами",
+  "main": "main.js",
+  "scripts": {
+    "start": "live-server --port=3000",
+    "build": "echo 'Build complete'",
+    "deploy": "gh-pages -d ."
+  },
+  "keywords": [
+    "dashboard",
+    "ui-components",
+    "javascript",
+    "oop"
+  ],
+  "author": "Бодрова Марина Павловна",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "gh-pages": "^5.0.0"
+  }
+}

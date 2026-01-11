@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Портфолио — Бодрова Марина</title>
+  <meta name="description" content="Портфолио-резюме UI/UX дизайнера: образование, навыки, учебные проекты и контакты." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <a class="skip" href="#main">Перейти к содержимому</a>
+
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <div class="brand">
+        <div class="brand__mark" aria-hidden="true">◎</div>
+        <div class="brand__text">
+          <span class="brand__name">Бодрова Марина</span>
+          <span class="brand__role">UI/UX Designer</span>
+        </div>
+      </div>
+
+      <div class="topbar__actions">
+        <button class="btn btn--ghost" id="themeToggle" type="button" aria-label="Переключить тему">
+          <span aria-hidden="true">🌓</span>
+          <span class="btn__text">Тема</span>
+        </button>
+
+        <button class="btn btn--primary" id="copyEmailBtn" type="button" data-email="misodi123@gmail.com">
+          <span aria-hidden="true">✉️</span>
+          <span class="btn__text">Скопировать email</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero container reveal">
+      <div class="hero__card">
+        <div class="hero__meta">
+          <p class="pill">Доступна для: <strong>стажировки / junior-позиции</strong></p>
+
+          <h1 class="hero__title">
+            Привет! Я <span class="accent">Марина</span>, создаю <span class="accent">удобные интерфейсы</span> и продумываю UX.
+          </h1>
+
+          <p class="hero__subtitle">
+            Молодой перспективный UI/UX дизайнер из Санкт-Петербурга. Люблю системный подход: исследование → сценарии → прототип → визуал.
+            Работаю в Figma, делаю аккуратные UI-киты и адаптивные экраны, стараюсь смотреть на продукт глазами пользователя.
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#projects">Смотреть проекты</a>
+            <a class="btn btn--ghost" href="#contacts">Контакты</a>
+          </div>
+
+          <div class="hero__chips" aria-label="Ключевые навыки">
+            <span class="chip">UX-логика</span>
+            <span class="chip">Прототипирование</span>
+            <span class="chip">UI-системы</span>
+            <span class="chip">Mobile-first</span>
+          </div>
+        </div>
+
+        <div class="hero__visual" aria-label="Блок с аватаром/иллюстрацией">
+          <div class="avatar">
+            <!-- Если захочешь фото: положи assets/avatar.jpg и раскомментируй -->
+            <!-- <img src="assets/avatar.jpg" alt="Фото Бодровой Марины" /> -->
+            <div class="avatar__placeholder" aria-hidden="true">
+              <span>МБ</span>
+            </div>
+          </div>
+
+          <div class="stats" aria-label="Короткие факты">
+            <div class="stat">
+              <div class="stat__num">3+</div>
+              <div class="stat__label">Учебных кейса</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num">2022–2026</div>
+              <div class="stat__label">Обучение</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num">EN</div>
+              <div class="stat__label">English</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="subnav container" aria-label="Навигация по разделам">
+      <a href="#about">Обо мне</a>
+      <a href="#experience">Опыт</a>
+      <a href="#education">Образование</a>
+      <a href="#skills">Навыки</a>
+      <a href="#projects">Проекты</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+
+    <section id="about" class="section container reveal">
+      <header class="section__head">
+        <h2>Обо мне</h2>
+        <p>Коротко: как я работаю и что для меня важно в дизайне.</p>
+      </header>
+
+      <div class="grid2">
+        <div class="card">
+          <h3>Профиль</h3>
+          <p>
+            Я UI/UX дизайнер, развиваюсь в направлении продуктового дизайна.
+            Стараюсь делать интерфейсы понятными, визуально чистыми и логичными: от структуры и сценариев до деталей типографики и компонентов.
+          </p>
+          <ul class="list">
+            <li><strong>Локация:</strong> Санкт-Петербург</li>
+            <li><strong>Формат:</strong> удалёнка / гибрид</li>
+            <li><strong>Интересы:</strong> дизайн-системы, мобильные интерфейсы, типографика</li>
+          </ul>
+        </div>
+
+        <div class="card card--accent">
+          <h3>Ценность</h3>
+          <p>
+            Я быстро учусь и люблю порядок в макетах: сетки, отступы, компоненты.
+            Внимательна к мелочам и умею доводить экран до “ощущения продукта”, а не просто “красивой картинки”.
+          </p>
+          <div class="badges">
+            <span class="badge">Системность</span>
+            <span class="badge">Внимание к деталям</span>
+            <span class="badge">Понятная логика</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section container reveal">
+      <header class="section__head">
+        <h2>Опыт</h2>
+        <p>Коммерческого опыта пока нет — делаю упор на учебные кейсы и практику.</p>
+      </header>
+
+      <div class="timeline">
+        <article class="titem">
+          <div class="titem__dot" aria-hidden="true"></div>
+          <div class="titem__body">
+            <header class="titem__head">
+              <h3>Учебные проекты / практика</h3>
+              <div class="titem__meta">UI/UX Designer · 2024 — 2026</div>
+            </header>
+            <ul class="list">
+              <li>Проработка структуры: цели, аудитория, сценарии, пользовательские потоки</li>
+              <li>Wireframes → прототип → UI-экраны (mobile-first)</li>
+              <li>Сбор UI-кита: кнопки, поля, состояния, типографика, сетка</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="titem">
+          <div class="titem__dot" aria-hidden="true"></div>
+          <div class="titem__body">
+            <header class="titem__head">
+              <h3>Командные задания (учёба)</h3>
+              <div class="titem__meta">Дизайн в группе · 2023 — 2026</div>
+            </header>
+            <ul class="list">
+              <li>Обсуждение решений, презентация макетов и аргументация UX</li>
+              <li>Правки по фидбеку и оформление финальной подачи</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="education" class="section container reveal">
+      <header class="section__head">
+        <h2>Образование</h2>
+        <p>Основное обучение.</p>
+      </header>
+
+      <div class="grid2">
+        <div class="card">
+          <h3>СПБГУПТД</h3>
+          <p class="muted">2022 — 2026</p>
+          <p>Учусь и параллельно собираю портфолио: UX-логика, композиция, работа с сеткой, оформление презентаций.</p>
+        </div>
+
+        <div class="card">
+          <h3>Курсы</h3>
+          <ul class="list">
+            <li>Пока нет добавленных сертификатов — при необходимости добавлю позже</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section container reveal">
+      <header class="section__head">
+        <h2>Навыки</h2>
+        <p>Фильтр по категориям реализован на JavaScript.</p>
+      </header>
+
+      <div class="filters" role="tablist" aria-label="Фильтр навыков">
+        <button class="filter is-active" type="button" data-skill-filter="all">Все</button>
+        <button class="filter" type="button" data-skill-filter="dev">Тех</button>
+        <button class="filter" type="button" data-skill-filter="design">Дизайн</button>
+        <button class="filter" type="button" data-skill-filter="soft">Soft</button>
+      </div>
+
+      <div class="skills">
+        <!-- Design -->
+        <span class="skill" data-skill="design">UX research (база)</span>
+        <span class="skill" data-skill="design">User flow / CJM</span>
+        <span class="skill" data-skill="design">Wireframes</span>
+        <span class="skill" data-skill="design">Прототипирование</span>
+        <span class="skill" data-skill="design">UI-kit / компоненты</span>
+        <span class="skill" data-skill="design">Типографика</span>
+        <span class="skill" data-skill="design">Адаптив (Mobile First)</span>
+        <span class="skill" data-skill="design">Доступность (основы)</span>
+
+        <!-- Tech -->
+        <span class="skill" data-skill="dev">Figma / FigJam</span>
+        <span class="skill" data-skill="dev">Photoshop (база)</span>
+        <span class="skill" data-skill="dev">Illustrator (база)</span>
+        <span class="skill" data-skill="dev">Miro / Notion</span>
+
+        <!-- Soft -->
+        <span class="skill" data-skill="soft">Коммуникация</span>
+        <span class="skill" data-skill="soft">Самоорганизация</span>
+        <span class="skill" data-skill="soft">Внимательность</span>
+        <span class="skill" data-skill="soft">Работа с фидбеком</span>
+      </div>
+    </section>
+
+    <section id="projects" class="section container reveal">
+      <header class="section__head">
+        <h2>Проекты</h2>
+        <p>Учебные кейсы (можешь позже добавить реальные ссылки на Behance/Figma).</p>
+      </header>
+
+      <div class="projects">
+        <article class="pcard">
+          <div class="pcard__top">
+            <h3>FinFlow — мобильный банкинг (концепт)</h3>
+            <span class="pill pill--dark">Figma · UX/UI</span>
+          </div>
+          <p>
+            Проработка сценариев: быстрые переводы, история операций, аналитика трат.
+            Wireframes → интерактивный прототип → UI-кит и экраны (mobile-first).
+          </p>
+          <div class="pcard__links">
+            <a href="#" target="_blank" rel="noreferrer">Figma (добавлю)</a>
+            <a href="#" target="_blank" rel="noreferrer">Case (добавлю)</a>
+          </div>
+        </article>
+
+        <article class="pcard">
+          <div class="pcard__top">
+            <h3>Redesign интернет-магазина одежды</h3>
+            <span class="pill pill--dark">UX · UI-kit</span>
+          </div>
+          <p>
+            Улучшение каталога и карточки товара: фильтры, варианты, размерная сетка, понятный CTA.
+            Акцент на типографике и читаемости.
+          </p>
+          <div class="pcard__links">
+            <a href="#" target="_blank" rel="noreferrer">Figma (добавлю)</a>
+            <a href="#" target="_blank" rel="noreferrer">Презентация (добавлю)</a>
+          </div>
+        </article>
+
+        <article class="pcard">
+          <div class="pcard__top">
+            <h3>Лендинг для студии / сервиса</h3>
+            <span class="pill pill--dark">UI · сетка</span>
+          </div>
+          <p>
+            Одностраничник с понятной структурой: оффер, преимущества, тарифы, FAQ, форма заявки.
+            Подача в современном “чистом” стиле.
+          </p>
+          <div class="pcard__links">
+            <a href="#" target="_blank" rel="noreferrer">Макет (добавлю)</a>
+            <a href="#" target="_blank" rel="noreferrer">Демо (добавлю)</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contacts" class="section container reveal">
+      <header class="section__head">
+        <h2>Контакты</h2>
+        <p>Можно написать в Telegram или на почту.</p>
+      </header>
+
+      <div class="grid2">
+        <div class="card">
+          <h3>Связаться</h3>
+
+          <form class="form" id="contactForm" novalidate>
+            <label>
+              <span>Имя</span>
+              <input name="name" type="text" autocomplete="name" placeholder="Например: Анна" required minlength="2" />
+            </label>
+
+            <label>
+              <span>Email</span>
+              <input name="email" type="email" autocomplete="email" placeholder="name@example.com" required />
+            </label>
+
+            <label>
+              <span>Сообщение</span>
+              <textarea name="message" rows="4" placeholder="Коротко: что нужно?" required minlength="10"></textarea>
+            </label>
+
+            <button class="btn btn--primary" type="submit">Проверить форму</button>
+            <p class="hint">Форма демонстрационная: JS валидирует поля и показывает уведомление.</p>
+          </form>
+        </div>
+
+        <div class="card card--accent">
+          <h3>Ссылки</h3>
+          <ul class="list">
+            <li><strong>Email:</strong> <a href="mailto:misodi123@gmail.com">misodi123@gmail.com</a></li>
+            <li><strong>Телефон:</strong> <a href="tel:+79934794866">+7 993 479 4866</a></li>
+            <li><strong>Telegram:</strong> <a href="https://t.me/mesodie" target="_blank" rel="noreferrer">@mesodie</a></li>
+            <li><strong>Портфолио:</strong> <span class="muted">Behance/Dribbble/LinkedIn — добавлю позже</span></li>
+          </ul>
+
+          <div class="note">
+            <strong>English:</strong> B2
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__left">
+        <p>
+          <strong>Нейросеть и время:</strong>
+          <span class="muted">ChatGPT — 30 минут</span>
+        </p>
+        <p>
+          <strong>JS-функционал:</strong>
+          <span class="muted">Переключение темы, фильтр навыков, анимация появления секций, копирование email, валидация формы</span>
+        </p>
+      </div>
+
+      <div class="footer__right">
+        <p class="muted">© <span id="year"></span> Бодрова Марина</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Интерактивная панель управления UI-компонентами</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/components.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Дополнительные стили для дебагга */
+        .debug-info {
+            position: fixed;
+            top: 10px;
+            left: 10px;
+            background: rgba(0,0,0,0.8);
+            color: white;
+            padding: 10px;
+            border-radius: 5px;
+            font-size: 12px;
+            z-index: 9999;
+        }
+    </style>
+</head>
+<body>
+    <!-- Отладочная информация -->
+    <div class="debug-info" id="debug-info">
+        Статус: Загрузка...
+    </div>
+
+    <div class="app-container">
+        <header class="header">
+            <h1><i class="fas fa-chart-line"></i> Персональный аналитический дашборд</h1>
+            <p class="subtitle">Управление виджетами с использованием ООП принципов</p>
+        </header>
+
+        <main class="main-content">
+            <section class="controls-panel">
+                <h2><i class="fas fa-plus-circle"></i> Добавить виджеты</h2>
+                <div class="controls">
+                    <button id="add-todo" class="btn btn-primary">
+                        <i class="fas fa-tasks"></i> Список дел
+                    </button>
+                    <button id="add-quote" class="btn btn-secondary">
+                        <i class="fas fa-quote-right"></i> Случайная цитата
+                    </button>
+                </div>
+                <div class="stats">
+                    <div class="stat-item">
+                        <i class="fas fa-cube"></i>
+                        <span>Активные виджеты: <span id="widget-count">0</span></span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="dashboard-section">
+                <h2><i class="fas fa-th-large"></i> Мои виджеты</h2>
+                <div id="dashboard" class="dashboard-grid">
+                    <!-- Виджеты будут добавлены сюда -->
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>Интерактивная панель управления UI-компонентами &copy; 2024</p>
+            <p class="tech-info">Использует: ES6 Modules, ООП, Fetch API</p>
+        </footer>
+    </div>
+
+    <script type="module" src="main.js"></script>
+    <script>
+        // Простой дебаггинг
+        document.addEventListener('DOMContentLoaded', function() {
+            document.getElementById('debug-info').textContent = 'DOM загружен';
+            console.log('DOM полностью загружен');
+        });
+        
+        window.addEventListener('load', function() {
+            document.getElementById('debug-info').textContent += ', все ресурсы загружены';
+            console.log('Все ресурсы загружены');
+        });
+    </script>
+</body>
+</html>

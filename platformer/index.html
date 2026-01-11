@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Neon Platformer — Canvas JS</title>
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo">◈</div>
+        <div class="brandText">
+          <div class="title">Neon Platformer</div>
+          <div class="subtitle">Canvas + Vanilla JS</div>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button class="btn ghost" id="btnPause" type="button">Пауза</button>
+        <button class="btn ghost" id="btnRestart" type="button">Рестарт</button>
+      </div>
+    </header>
+
+    <main class="stageWrap">
+      <canvas id="game" width="960" height="540" aria-label="Игра-платформер"></canvas>
+
+      <!-- HUD -->
+      <div class="hud" aria-label="Игровой интерфейс">
+        <div class="hudCard">
+          <div class="hudRow">
+            <span class="pill" id="hudLevel">Уровень: 1</span>
+            <span class="pill" id="hudScore">Очки: 0</span>
+            <span class="pill" id="hudCoins">Монеты: 0</span>
+          </div>
+
+          <div class="hudRow">
+            <div class="hearts" id="hudHearts" aria-label="Здоровье"></div>
+            <div class="progressWrap" aria-label="Прогресс до портала">
+              <div class="progressBar" id="hudProgress"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="toast" id="toast" role="status" aria-live="polite"></div>
+      </div>
+
+      <!-- Mobile controls -->
+      <div class="mobileControls" aria-label="Мобильное управление">
+        <button class="mcBtn" id="mcLeft" type="button">◀</button>
+        <button class="mcBtn" id="mcRight" type="button">▶</button>
+        <button class="mcBtn jump" id="mcJump" type="button">⤒</button>
+      </div>
+
+      <!-- Overlay screens -->
+      <div class="overlay isVisible" id="overlay">
+        <div class="panel">
+          <div class="panelTitle">Neon Platformer</div>
+          <p class="panelText">
+            Управление: <b>A/D</b> или <b>←/→</b>, прыжок <b>Space/W/↑</b>. <br/>
+            Собирай монеты, избегай шипов и дронов, дойди до портала.
+          </p>
+
+          <div class="levelGrid">
+            <button class="btn primary" data-level="0" type="button">Старт: Уровень 1</button>
+            <button class="btn primary" data-level="1" type="button">Старт: Уровень 2</button>
+          </div>
+
+          <div class="panelMeta">
+            <div class="metaLine"><b>Нейросеть и время:</b> ChatGPT — <span class="muted">45 минут (замени на своё)</span></div>
+            <div class="metaLine"><b>Создано с помощью нейросети:</b> структура проекта, классы, физика, коллизии, UI/overlay</div>
+          </div>
+
+          <div class="panelFooter">
+            <button class="btn ghost" id="btnHow" type="button">Что здесь сделано</button>
+            <button class="btn ghost" id="btnCloseOverlay" type="button">Закрыть</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Small modal -->
+      <div class="modal" id="modal">
+        <div class="modalCard">
+          <div class="modalTitle">Функционал</div>
+          <ul class="modalList">
+            <li>Canvas рендер + параллакс фон</li>
+            <li>Персонаж: движение, прыжок, гравитация</li>
+            <li>Коллизии с платформами (AABB + разделение осей)</li>
+            <li>Монеты (очки) + частицы</li>
+            <li>Шипы/дроны (урон), здоровье</li>
+            <li>Портал-финиш, 2 уровня + выбор</li>
+            <li>Пауза/рестарт, мобильные кнопки</li>
+          </ul>
+          <button class="btn primary" id="btnModalClose" type="button">Ок</button>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="footCard">
+      </div>
+    </footer>
+  </div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

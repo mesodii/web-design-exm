@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Каталог работ</title>
+  <meta name="description" content="Каталог выполненных проектов: быстрый переход к каждой работе, поиск, сортировка и смена темы." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="topbar">
+    <div class="topbar__left">
+      <div class="brand" aria-label="Каталог работ">
+        <span class="brand__dot" aria-hidden="true"></span>
+        <span class="brand__text">Каталог работ</span>
+      </div>
+      <span class="pill" id="countPill" aria-live="polite">0 проектов</span>
+    </div>
+
+    <div class="topbar__right">
+      <label class="search" aria-label="Поиск по проектам">
+        <span class="search__icon" aria-hidden="true">⌕</span>
+        <input id="searchInput" type="search" placeholder="Поиск: проект, тег, путь…" autocomplete="off" />
+      </label>
+
+      <label class="select">
+        <span class="select__label">Сортировка</span>
+        <select id="sortSelect" aria-label="Сортировка проектов">
+          <option value="title">По названию</option>
+          <option value="path">По пути</option>
+        </select>
+      </label>
+
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Переключить тему" title="Тема: системная">
+        <span class="icon" aria-hidden="true" id="themeIcon">◐</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="hero">
+      <div class="hero__text">
+        <h1>Быстрый доступ ко всем проектам</h1>
+      </div>
+
+      <div class="hero__actions">
+        <button class="btn" id="openAllBtn" type="button">Открыть всё в новых вкладках</button>
+        <button class="btn btn--ghost" id="resetBtn" type="button" title="Сбросить поиск и сортировку">Сбросить фильтры</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel__header">
+        <h2 class="panel__title">Проекты</h2>
+        <div class="panel__meta">
+          <span class="muted" id="metaText"></span>
+        </div>
+      </div>
+
+      <div id="grid" class="grid" aria-live="polite"></div>
+
+      <div id="empty" class="empty" hidden>
+        <div class="empty__card">
+          <div class="empty__icon" aria-hidden="true">🗂️</div>
+          <h3>Ничего не найдено</h3>
+          <p class="muted">Попробуй изменить запрос в поиске или сбросить фильтры.</p>
+          <button class="btn" id="emptyResetBtn" type="button">Сбросить</button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p class="muted">
+        Сделано для защиты: адаптивная сетка, доступность (focus/skip-link), чистая вёрстка и модульная логика.
+      </p>
+    </footer>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
